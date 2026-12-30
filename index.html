@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Иван · Сайты для малого бизнеса</title>
+  <title>Иван · Сайты и веб-сервисы для бизнеса</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
@@ -49,17 +49,18 @@
     .nav a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color 0.2s; }
     .nav a:hover { color: var(--text); }
 
-    .hero { padding: 80px 0 60px; max-width: 780px; }
+    .hero { padding: 80px 0 60px; max-width: 800px; }
     .badge, .tag {
       display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
       color: #60a5fa; background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.25);
       padding: 6px 12px; border-radius: 999px; margin-bottom: 20px;
     }
 
-    h1, h2 { font-family: 'Unbounded', sans-serif; line-height: 1.2; }
+    h1, h2, h3 { font-family: 'Unbounded', sans-serif; line-height: 1.25; }
     h1 { font-size: clamp(28px, 4.5vw, 46px); margin-bottom: 18px; }
     h2 { font-size: clamp(22px, 3vw, 30px); margin-bottom: 24px; }
-    .lead { color: var(--muted); font-size: 17px; max-width: 600px; margin-bottom: 30px; }
+    h3 { font-size: 16px; margin-bottom: 8px; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 620px; margin-bottom: 30px; }
 
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn {
@@ -102,6 +103,14 @@
     .ext { color: #60a5fa; text-decoration: none; font-weight: 600; }
     #demoFrame { width: 100%; height: 560px; border: none; display: block; background: #0b0f19; }
 
+    .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .f-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px;
+      transition: border-color 0.2s;
+    }
+    .f-card:hover { border-color: rgba(59, 130, 246, 0.45); }
+    .f-card p { color: var(--muted); font-size: 14px; }
+
     .calc-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; }
     .calc-opts { display: flex; flex-direction: column; gap: 12px; }
     .opt {
@@ -109,6 +118,7 @@
       padding: 16px 18px; border-radius: 12px; cursor: pointer; font-size: 15px; transition: border-color 0.2s;
     }
     .opt:hover { border-color: var(--accent); }
+    .opt.disabled { opacity: 0.45; pointer-events: none; }
     .opt input { accent-color: var(--accent); width: 18px; height: 18px; }
 
     .calc-res {
@@ -116,7 +126,7 @@
       border-radius: 14px; padding: 28px; display: flex; flex-direction: column; justify-content: center;
     }
     .muted { color: var(--muted); font-size: 14px; }
-    .total { font-family: 'Unbounded', sans-serif; font-size: 32px; font-weight: 700; margin: 8px 0 4px; color: #fff; }
+    .total { font-family: 'Unbounded', sans-serif; font-size: 30px; font-weight: 700; margin: 8px 0 4px; color: #fff; }
     .days { color: #60a5fa; font-weight: 600; font-size: 15px; }
 
     .foot { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 14px; }
@@ -124,7 +134,7 @@
     .foot a:hover { color: var(--text); }
 
     @media (max-width: 768px) {
-      .calc-grid { grid-template-columns: 1fr; }
+      .features-grid, .calc-grid { grid-template-columns: 1fr; }
       .nav { display: none; }
       #demoFrame { height: 480px; }
     }
@@ -136,6 +146,7 @@
       <a href="#" class="brand">Иван · Сайты для бизнеса</a>
       <nav class="nav">
         <a href="#showcase">Кейсы</a>
+        <a href="#more">Возможности</a>
         <a href="#calc">Расчёт</a>
         <a href="#contact">Контакты</a>
       </nav>
@@ -144,9 +155,9 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="badge">Запуск за 2–3 дня · Без агентских наценок</span>
-      <h1>Делаю сайты для малого бизнеса, которые приносят заявки</h1>
-      <p class="lead">Понятная структура, быстрая загрузка на телефонах и переход в ВК или Telegram в один клик.</p>
+      <span class="badge">От быстрых лендингов за 2–3 дня до ботов и веб-сервисов</span>
+      <h1>Делаю сайты и веб-инструменты для бизнеса, которые приносят заявки</h1>
+      <p class="lead">Понятная структура, адаптация под смартфоны, калькуляторы, интеграции и быстрый переход в ВК или Telegram.</p>
       <div class="actions">
         <a href="#contact" class="btn primary">Обсудить задачу</a>
         <a href="#showcase" class="btn ghost">Покрутить примеры</a>
@@ -182,6 +193,29 @@
       </div>
     </section>
 
+    <section id="more" class="block">
+      <span class="tag">Без рамок шаблонов</span>
+      <h2>Если нужен не просто одностраничник</h2>
+      <div class="features-grid">
+        <div class="f-card">
+          <h3>Telegram-боты и Mini Apps</h3>
+          <p>Приём заявок, онлайн-запись, витрина товаров прямо внутри мессенджера и мгновенные уведомления владельцу.</p>
+        </div>
+        <div class="f-card">
+          <h3>Сложные калькуляторы и квизы</h3>
+          <p>Многошаговый расчёт стоимости услуг с формулами, фильтрацией прайса и отправкой готовой сметы клиенту.</p>
+        </div>
+        <div class="f-card">
+          <h3>Интеграции и автоматизация</h3>
+          <p>Передача лидов с сайта сразу в Telegram, ВКонтакте, Google Таблицы или вашу CRM без потери обращений.</p>
+        </div>
+        <div class="f-card">
+          <h3>Веб-панели и нестандартная логика</h3>
+          <p>Небольшие внутренние сервисы, учёт заказов, интерактивные каталоги и индивидуальные функции под ваш процесс.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="calc" class="block">
       <span class="tag">Прозрачный расчёт</span>
       <h2>Соберите формат под вашу задачу</h2>
@@ -189,21 +223,22 @@
         <div class="calc-opts">
           <label class="opt"><input type="radio" name="base" value="3000" data-days="1–2 дня" checked /> Визитка / мультиссылка (от 3 000 ₽)</label>
           <label class="opt"><input type="radio" name="base" value="6000" data-days="2–3 дня" /> Лендинг под ключ на 5–7 блоков (от 6 000 ₽)</label>
-          <label class="opt"><input type="checkbox" id="optCalc" value="1500" /> Калькулятор сметы или прайс с фильтрами (+1 500 ₽)</label>
-          <label class="opt"><input type="checkbox" id="optSeo" value="1000" /> Настройка мета-тегов, фавиконки и запуск на домене (+1 000 ₽)</label>
+          <label class="opt"><input type="radio" name="base" value="custom" data-days="от 3–5 дней" /> Нестандартный проект: веб-сервис, бот или сложная логика</label>
+          <label class="opt addon"><input type="checkbox" id="optCalc" value="1500" /> Калькулятор сметы или прайс с фильтрами (+1 500 ₽)</label>
+          <label class="opt addon"><input type="checkbox" id="optSeo" value="1000" /> Настройка мета-тегов, фавиконки и запуск на домене (+1 000 ₽)</label>
         </div>
         <div class="calc-res">
           <div class="muted">Ориентировочно</div>
           <div class="total" id="totalPrice">от 3 000 ₽</div>
           <div class="days" id="totalDays">Срок: 1–2 дня</div>
-          <a href="#contact" class="btn primary full">Зафиксировать расчёт</a>
+          <a href="#contact" class="btn primary full">Обсудить проект</a>
         </div>
       </div>
     </section>
 
     <section id="contact" class="block cta">
-      <h2>Напишите вашу нишу — покажу, как оформить сайт</h2>
-      <p class="lead">Отвечаю лично в течение 15 минут. Можно сразу скинуть ссылку на группу ВК.</p>
+      <h2>Опишите задачу — от простой визитки до бота или веб-сервиса</h2>
+      <p class="lead">Отвечаю лично в течение 15 минут. Можно сразу скинуть ссылку на группу ВК или набросок идеи.</p>
       <div class="actions">
         <a href="https://vk.ru/izenkov2" target="_blank" class="btn primary">Написать во ВКонтакте</a>
         <a href="https://t.me/zawaaka" target="_blank" class="btn ghost">Написать в Telegram</a>
@@ -213,7 +248,7 @@
 
   <footer class="foot">
     <div class="wrap row">
-      <span>Иван · Сайты для бизнеса</span>
+      <span>Иван · Сайты и веб-сервисы</span>
       <a href="#">Наверх ↑</a>
     </div>
   </footer>
@@ -229,10 +264,6 @@
         try {
           const doc = frame.contentDocument || frame.contentWindow.document;
           if (!doc) return;
-          const bar = doc.querySelector('.demo-top-bar, .portfolio-bar, [class*="back-bar"], header:first-child');
-          if (bar && bar.textContent.includes('портфолио')) {
-            bar.style.display = 'none';
-          }
           doc.querySelectorAll('a, div, nav, header').forEach(el => {
             if (el.children.length <= 3 && el.textContent.includes('Назад к портфолио')) {
               el.style.display = 'none';
@@ -270,6 +301,7 @@
       });
 
       const radios = document.querySelectorAll('input[name="base"]');
+      const addons = document.querySelectorAll('.opt.addon');
       const optCalc = document.getElementById('optCalc');
       const optSeo = document.getElementById('optSeo');
       const totalPrice = document.getElementById('totalPrice');
@@ -277,6 +309,13 @@
 
       function updateCalc() {
         const selected = document.querySelector('input[name="base"]:checked');
+        if (selected.value === 'custom') {
+          addons.forEach(a => a.classList.add('disabled'));
+          totalPrice.textContent = 'По оценке';
+          totalDays.textContent = `Срок: ${selected.dataset.days}`;
+          return;
+        }
+        addons.forEach(a => a.classList.remove('disabled'));
         let sum = parseInt(selected.value, 10);
         if (optCalc.checked) sum += parseInt(optCalc.value, 10);
         if (optSeo.checked) sum += parseInt(optSeo.value, 10);
