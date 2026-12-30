@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Иван · Сайты и веб-сервисы для бизнеса</title>
+  <title>Иван — Сайты и онлайн-запись для бизнеса</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
@@ -17,51 +17,41 @@
       --accent: #3b82f6;
       --accent-hover: #2563eb;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-
     body {
       font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
-      background-image: 
-        radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.15), transparent 55%),
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.14), transparent 55%),
         linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
       background-size: 100% 100%, 44px 44px, 44px 44px;
       color: var(--text);
       line-height: 1.6;
     }
-
     .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
     .row { display: flex; align-items: center; justify-content: space-between; }
-
     .top {
       position: sticky; top: 0; z-index: 20;
-      background: rgba(9, 12, 20, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      padding: 16px 0;
+      background: rgba(9, 12, 20, 0.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border); padding: 16px 0;
     }
-
     .brand { font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; }
     .nav { display: flex; gap: 24px; }
     .nav a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color 0.2s; }
     .nav a:hover { color: var(--text); }
-
-    .hero { padding: 80px 0 60px; max-width: 800px; }
+    .hero { padding: 80px 0 60px; max-width: 820px; }
     .badge, .tag {
-      display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
-      color: #60a5fa; background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.25);
-      padding: 6px 12px; border-radius: 999px; margin-bottom: 20px;
+      display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #60a5fa; background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.25); padding: 6px 12px; border-radius: 999px; margin-bottom: 18px;
     }
-
     h1, h2, h3 { font-family: 'Unbounded', sans-serif; line-height: 1.25; }
-    h1 { font-size: clamp(28px, 4.5vw, 46px); margin-bottom: 18px; }
-    h2 { font-size: clamp(22px, 3vw, 30px); margin-bottom: 24px; }
-    h3 { font-size: 16px; margin-bottom: 8px; }
-    .lead { color: var(--muted); font-size: 17px; max-width: 620px; margin-bottom: 30px; }
-
+    h1 { font-size: clamp(26px, 4.2vw, 42px); margin-bottom: 18px; }
+    h2 { font-size: clamp(21px, 2.8vw, 28px); margin-bottom: 22px; }
+    h3 { font-size: 15px; margin-bottom: 8px; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 640px; margin-bottom: 28px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
@@ -71,26 +61,21 @@
     .btn.primary { background: var(--accent); color: #fff; }
     .btn.primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
     .btn.ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-    .btn.ghost:hover { border-color: #3b82f6; }
+    .btn.ghost:hover { border-color: var(--accent); }
     .btn.full { width: 100%; margin-top: 18px; }
-
-    .block { padding: 64px 0; border-top: 1px solid var(--border); }
+    .block { padding: 60px 0; border-top: 1px solid var(--border); }
     .head-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
     .head-row h2 { margin-bottom: 0; }
     .controls { display: flex; flex-wrap: wrap; gap: 10px; }
-
-    .tabs, .view-switch {
-      display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 4px;
-    }
+    .tabs, .view-switch { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 4px; }
     .tab, .vbtn {
-      background: transparent; border: none; color: var(--muted); padding: 8px 14px; border-radius: 7px;
-      font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s;
+      background: transparent; border: none; color: var(--muted); padding: 8px 14px;
+      border-radius: 7px; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s;
     }
     .tab.active, .vbtn.active { background: var(--accent); color: #fff; }
-
     .browser {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); transition: max-width 0.3s ease; margin: 0 auto;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); transition: max-width 0.3s ease; margin: 0 auto;
     }
     .browser.mobile-mode { max-width: 390px; border-width: 6px; border-radius: 28px; }
     .browser-bar {
@@ -99,18 +84,23 @@
     }
     .dots { display: flex; gap: 6px; }
     .dots i { width: 10px; height: 10px; border-radius: 50%; background: #28334d; display: block; }
-    .url-pill { color: var(--muted); background: var(--bg); padding: 4px 12px; border-radius: 6px; border: 1px solid var(--border); }
+    .url-pill { color: var(--muted); background: var(--bg); padding: 4px 12px; border-radius: 6px; border: 1px solid var(--border); font-family: monospace; }
     .ext { color: #60a5fa; text-decoration: none; font-weight: 600; }
-    #demoFrame { width: 100%; height: 560px; border: none; display: block; background: #0b0f19; }
-
-    .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .f-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px;
+    #demoFrame { width: 100%; height: 540px; border: none; display: block; background: #fff; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px;
       transition: border-color 0.2s;
     }
-    .f-card:hover { border-color: rgba(59, 130, 246, 0.45); }
-    .f-card p { color: var(--muted); font-size: 14px; }
-
+    .card:hover { border-color: rgba(59, 130, 246, 0.5); }
+    .card p { color: var(--muted); font-size: 14px; }
+    .about-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px;
+      display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: center;
+    }
+    .about-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--text); }
+    .about-list li { padding-left: 20px; position: relative; }
+    .about-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
     .calc-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; }
     .calc-opts { display: flex; flex-direction: column; gap: 12px; }
     .opt {
@@ -118,9 +108,7 @@
       padding: 16px 18px; border-radius: 12px; cursor: pointer; font-size: 15px; transition: border-color 0.2s;
     }
     .opt:hover { border-color: var(--accent); }
-    .opt.disabled { opacity: 0.45; pointer-events: none; }
-    .opt input { accent-color: var(--accent); width: 18px; height: 18px; }
-
+    .opt input { accent-color: var(--accent); width: 18px; height: 18px; flex-shrink: 0; }
     .calc-res {
       background: linear-gradient(160deg, #131b2e, #0d121f); border: 1px solid rgba(59, 130, 246, 0.35);
       border-radius: 14px; padding: 28px; display: flex; flex-direction: column; justify-content: center;
@@ -128,15 +116,13 @@
     .muted { color: var(--muted); font-size: 14px; }
     .total { font-family: 'Unbounded', sans-serif; font-size: 30px; font-weight: 700; margin: 8px 0 4px; color: #fff; }
     .days { color: #60a5fa; font-weight: 600; font-size: 15px; }
-
     .foot { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 14px; }
     .foot a { color: var(--muted); text-decoration: none; }
     .foot a:hover { color: var(--text); }
-
     @media (max-width: 768px) {
-      .features-grid, .calc-grid { grid-template-columns: 1fr; }
+      .calc-grid, .about-box { grid-template-columns: 1fr; }
       .nav { display: none; }
-      #demoFrame { height: 480px; }
+      #demoFrame { height: 460px; }
     }
   </style>
 </head>
@@ -145,9 +131,10 @@
     <div class="wrap row">
       <a href="#" class="brand">Иван · Сайты для бизнеса</a>
       <nav class="nav">
-        <a href="#showcase">Кейсы</a>
-        <a href="#more">Возможности</a>
-        <a href="#calc">Расчёт</a>
+        <a href="#showcase">Примеры</a>
+        <a href="#features">Что внутри</a>
+        <a href="#about">Как работаю</a>
+        <a href="#calc">Цены</a>
         <a href="#contact">Контакты</a>
       </nav>
     </div>
@@ -155,26 +142,26 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="badge">От быстрых лендингов за 2–3 дня до ботов и веб-сервисов</span>
-      <h1>Делаю сайты и веб-инструменты для бизнеса, которые приносят заявки</h1>
-      <p class="lead">Понятная структура, адаптация под смартфоны, калькуляторы, интеграции и быстрый переход в ВК или Telegram.</p>
+      <span class="badge">Запуск за 2–4 дня · Без агентских наценок</span>
+      <h1>Собираю сайты для малого бизнеса с онлайн-записью и заявками в ВК и MAX</h1>
+      <p class="lead">Понятный прайс, удобная версия для смартфона и быстрая отправка заказа без лишних звонков и сложных систем.</p>
       <div class="actions">
         <a href="#contact" class="btn primary">Обсудить задачу</a>
-        <a href="#showcase" class="btn ghost">Покрутить примеры</a>
+        <a href="#showcase" class="btn ghost">Посмотреть примеры</a>
       </div>
     </section>
 
     <section id="showcase" class="block">
       <div class="head-row">
         <div>
-          <span class="tag">Живое превью</span>
-          <h2>Покликайте демо-сайты прямо здесь</h2>
+          <span class="tag">Примеры работ</span>
+          <h2>Покликайте готовые сайты прямо здесь</h2>
         </div>
         <div class="controls">
           <div class="tabs" id="caseTabs">
-            <button class="tab active" data-url="cases/autoservice/">СТО «Гараж 03»</button>
-            <button class="tab" data-url="cases/remont/">«РемСтрой 03»</button>
-            <button class="tab" data-url="cases/barbershop/">«ЦЕХ 03»</button>
+            <button class="tab active" data-url="cases/autoservice/" data-display="garage03.ru">СТО «Гараж 03»</button>
+            <button class="tab" data-url="cases/remont/" data-display="remstroy03.ru">«РемСтрой 03»</button>
+            <button class="tab" data-url="cases/barbershop/" data-display="ceh03.ru">«ЦЕХ 03»</button>
           </div>
           <div class="view-switch">
             <button class="vbtn active" data-mode="desktop">ПК</button>
@@ -186,59 +173,91 @@
       <div class="browser" id="previewBox">
         <div class="browser-bar">
           <span class="dots"><i></i><i></i><i></i></span>
-          <span class="url-pill" id="previewUrl">cases/autoservice/</span>
-          <a href="cases/autoservice/" target="_blank" id="openFull" class="ext">Открыть в новой вкладке ↗</a>
+          <span class="url-pill" id="previewUrl">garage03.ru</span>
+          <a href="cases/autoservice/" target="_blank" id="openFull" class="ext">Открыть на весь экран ↗</a>
         </div>
         <iframe id="demoFrame" src="cases/autoservice/" title="Демо-сайт"></iframe>
       </div>
     </section>
 
-    <section id="more" class="block">
-      <span class="tag">Без рамок шаблонов</span>
-      <h2>Если нужен не просто одностраничник</h2>
-      <div class="features-grid">
-        <div class="f-card">
-          <h3>Telegram-боты и Mini Apps</h3>
-          <p>Приём заявок, онлайн-запись, витрина товаров прямо внутри мессенджера и мгновенные уведомления владельцу.</p>
+    <section id="features" class="block">
+      <span class="tag">Польза для бизнеса</span>
+      <h2>Что можно прикрутить к вашему сайту</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Заявки в ВК и MAX</h3>
+          <p>Заявка с сайта сразу падает вам в сообщения сообщества или в мессенджер — не нужно постоянно сидеть на телефоне.</p>
         </div>
-        <div class="f-card">
-          <h3>Сложные калькуляторы и квизы</h3>
-          <p>Многошаговый расчёт стоимости услуг с формулами, фильтрацией прайса и отправкой готовой сметы клиенту.</p>
+        <div class="card">
+          <h3>Калькулятор цены</h3>
+          <p>Клиент сам считает стоимость услуги на сайте, а вы получаете уже прогретую заявку с выбранными параметрами.</p>
         </div>
-        <div class="f-card">
-          <h3>Интеграции и автоматизация</h3>
-          <p>Передача лидов с сайта сразу в Telegram, ВКонтакте, Google Таблицы или вашу CRM без потери обращений.</p>
+        <div class="card">
+          <h3>Витрина и заказ в 2 клика</h3>
+          <p>Понятный каталог товаров или услуг с ценами и быстрым оформлением доставки без долгих переписок в личке.</p>
         </div>
-        <div class="f-card">
-          <h3>Веб-панели и нестандартная логика</h3>
-          <p>Небольшие внутренние сервисы, учёт заказов, интерактивные каталоги и индивидуальные функции под ваш процесс.</p>
+        <div class="card">
+          <h3>Учёт без сложных CRM</h3>
+          <p>Простая таблица или мини-панель под ваши задачи: список записей, статусы заказов и база клиентов с телефона.</p>
         </div>
+      </div>
+    </section>
+
+    <section id="about" class="block">
+      <span class="tag">Подход к работе</span>
+      <h2>Работаю напрямую, без менеджеров и воды</h2>
+      <div class="about-box">
+        <div>
+          <p class="lead" style="margin-bottom: 14px; font-size: 16px;">Привет, я Иван. Делаю быстрые сайты и удобные веб-инструменты для локального бизнеса, мастерских, студий и сферы услуг.</p>
+          <p class="muted">Не продаю «воздух» и не навязываю дорогие конструкторы с ежемесячной платой — собираю лёгкий сайт, который быстро открывается с мобильного интернета и сразу приводит клиента к заявке.</p>
+        </div>
+        <ul class="about-list">
+          <li>Бесплатный набросок первого экрана в день обращения</li>
+          <li>Поэтапная оплата только после показа результата</li>
+          <li>Помогаю привязать ваш домен и настроить приём заявок</li>
+          <li>Остаюсь на связи после запуска, если нужно обновить прайс</li>
+        </ul>
       </div>
     </section>
 
     <section id="calc" class="block">
-      <span class="tag">Прозрачный расчёт</span>
-      <h2>Соберите формат под вашу задачу</h2>
+      <span class="tag">Стоимость и сроки</span>
+      <h2>Ориентировочный расчёт под вашу задачу</h2>
       <div class="calc-grid">
         <div class="calc-opts">
-          <label class="opt"><input type="radio" name="base" value="3000" data-days="1–2 дня" checked /> Визитка / мультиссылка (от 3 000 ₽)</label>
-          <label class="opt"><input type="radio" name="base" value="6000" data-days="2–3 дня" /> Лендинг под ключ на 5–7 блоков (от 6 000 ₽)</label>
-          <label class="opt"><input type="radio" name="base" value="custom" data-days="от 3–5 дней" /> Нестандартный проект: веб-сервис, бот или сложная логика</label>
-          <label class="opt addon"><input type="checkbox" id="optCalc" value="1500" /> Калькулятор сметы или прайс с фильтрами (+1 500 ₽)</label>
-          <label class="opt addon"><input type="checkbox" id="optSeo" value="1000" /> Настройка мета-тегов, фавиконки и запуск на домене (+1 000 ₽)</label>
+          <label class="opt">
+            <input type="radio" name="base" value="4000" data-days="1–2 дня" data-custom="0" checked />
+            <span>Простой одностраничник / визитка (от 4 000 ₽)</span>
+          </label>
+          <label class="opt">
+            <input type="radio" name="base" value="8000" data-days="2–4 дня" data-custom="0" />
+            <span>Сайт с прайсом, записью и заявками в ВК или MAX (от 8 000 ₽)</span>
+          </label>
+          <label class="opt">
+            <input type="radio" name="base" value="15000" data-days="от 5 дней" data-custom="1" />
+            <span>Индивидуальный проект: каталог, сложный калькулятор или панель (от 15 000 ₽)</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" class="addon" value="2000" />
+            <span>Добавить интерактивный расчёт стоимости услуг (+2 000 ₽)</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" class="addon" value="1500" />
+            <span>Подключить домен, Яндекс Карту и базовую настройку поиска (+1 500 ₽)</span>
+          </label>
         </div>
         <div class="calc-res">
           <div class="muted">Ориентировочно</div>
-          <div class="total" id="totalPrice">от 3 000 ₽</div>
+          <div class="total" id="totalPrice">от 4 000 ₽</div>
           <div class="days" id="totalDays">Срок: 1–2 дня</div>
-          <a href="#contact" class="btn primary full">Обсудить проект</a>
+          <a href="#contact" class="btn primary full">Обсудить этот вариант</a>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="block cta">
-      <h2>Опишите задачу — от простой визитки до бота или веб-сервиса</h2>
-      <p class="lead">Отвечаю лично в течение 15 минут. Можно сразу скинуть ссылку на группу ВК или набросок идеи.</p>
+    <section id="contact" class="block">
+      <h2>Напишите вашу задачу — покажу, как оформить</h2>
+      <p class="lead">Можно сразу скинуть ссылку на группу ВК или текущий сайт. Отвечаю лично в течение 15 минут.</p>
       <div class="actions">
         <a href="https://vk.ru/izenkov2" target="_blank" class="btn primary">Написать во ВКонтакте</a>
         <a href="https://t.me/zawaaka" target="_blank" class="btn ghost">Написать в Telegram</a>
@@ -248,85 +267,56 @@
 
   <footer class="foot">
     <div class="wrap row">
-      <span>Иван · Сайты и веб-сервисы</span>
+      <span>Иван · Сайты для бизнеса</span>
       <a href="#">Наверх ↑</a>
     </div>
   </footer>
 
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const tabs = document.querySelectorAll('.tab');
-      const frame = document.getElementById('demoFrame');
-      const urlPill = document.getElementById('previewUrl');
-      const openFull = document.getElementById('openFull');
+    const tabs = document.querySelectorAll('.tab');
+    const frame = document.getElementById('demoFrame');
+    const urlPill = document.getElementById('previewUrl');
+    const openFull = document.getElementById('openFull');
 
-      function hideTopBarInFrame() {
-        try {
-          const doc = frame.contentDocument || frame.contentWindow.document;
-          if (!doc) return;
-          doc.querySelectorAll('a, div, nav, header').forEach(el => {
-            if (el.children.length <= 3 && el.textContent.includes('Назад к портфолио')) {
-              el.style.display = 'none';
-            }
-          });
-        } catch (e) {}
-      }
-
-      frame.addEventListener('load', hideTopBarInFrame);
-
-      tabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-          tabs.forEach(t => t.classList.remove('active'));
-          tab.classList.add('active');
-          const url = tab.dataset.url;
-          frame.src = url;
-          urlPill.textContent = url;
-          openFull.href = url;
-        });
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        btn.classList.add('active');
+        const realUrl = btn.dataset.url;
+        const displayUrl = btn.dataset.display || realUrl;
+        frame.src = realUrl;
+        urlPill.textContent = displayUrl;
+        openFull.href = realUrl;
       });
-
-      const viewBtns = document.querySelectorAll('.vbtn');
-      const previewBox = document.getElementById('previewBox');
-
-      viewBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          viewBtns.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          if (btn.dataset.mode === 'mobile') {
-            previewBox.classList.add('mobile-mode');
-          } else {
-            previewBox.classList.remove('mobile-mode');
-          }
-        });
-      });
-
-      const radios = document.querySelectorAll('input[name="base"]');
-      const addons = document.querySelectorAll('.opt.addon');
-      const optCalc = document.getElementById('optCalc');
-      const optSeo = document.getElementById('optSeo');
-      const totalPrice = document.getElementById('totalPrice');
-      const totalDays = document.getElementById('totalDays');
-
-      function updateCalc() {
-        const selected = document.querySelector('input[name="base"]:checked');
-        if (selected.value === 'custom') {
-          addons.forEach(a => a.classList.add('disabled'));
-          totalPrice.textContent = 'По оценке';
-          totalDays.textContent = `Срок: ${selected.dataset.days}`;
-          return;
-        }
-        addons.forEach(a => a.classList.remove('disabled'));
-        let sum = parseInt(selected.value, 10);
-        if (optCalc.checked) sum += parseInt(optCalc.value, 10);
-        if (optSeo.checked) sum += parseInt(optSeo.value, 10);
-        totalPrice.textContent = `от ${sum.toLocaleString('ru-RU')} ₽`;
-        totalDays.textContent = `Срок: ${selected.dataset.days}`;
-      }
-
-      radios.forEach(r => r.addEventListener('change', updateCalc));
-      optCalc.addEventListener('change', updateCalc);
-      optSeo.addEventListener('change', updateCalc);
     });
+
+    const vbtns = document.querySelectorAll('.vbtn');
+    const previewBox = document.getElementById('previewBox');
+    vbtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        vbtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        previewBox.classList.toggle('mobile-mode', btn.dataset.mode === 'mobile');
+      });
+    });
+
+    const radios = document.querySelectorAll('input[name="base"]');
+    const addons = document.querySelectorAll('.addon');
+    const totalPrice = document.getElementById('totalPrice');
+    const totalDays = document.getElementById('totalDays');
+
+    function recalc() {
+      const activeRadio = document.querySelector('input[name="base"]:checked');
+      let sum = parseInt(activeRadio.value, 10);
+      addons.forEach(ch => {
+        if (ch.checked) sum += parseInt(ch.value, 10);
+      });
+      totalPrice.textContent = 'от ' + sum.toLocaleString('ru-RU') + ' ₽';
+      totalDays.textContent = 'Срок: ' + activeRadio.dataset.days;
+    }
+
+    radios.forEach(r => r.addEventListener('change', recalc));
+    addons.forEach(a => a.addEventListener('change', recalc));
   </script>
 </body>
 </html>
