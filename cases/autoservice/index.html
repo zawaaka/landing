@@ -1,108 +1,69 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>СТО «Гараж 03» — Честный автосервис и диагностика</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ea580c'/%3E%3Cpath d='M9 16h14M16 9v14' stroke='%23ffffff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>СТО «Гараж 03» — Ремонт и диагностика авто</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#111317;color:#f3f4f6;line-height:1.5}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:20px 0;border-bottom:1px solid #232730;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;font-size:20px;letter-spacing:1px}.logo span{background:#ea580c;color:#fff;padding:2px 8px;border-radius:4px;margin-right:8px}
+  .hero{padding:60px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+  h1{font-size:36px;line-height:1.15;margin-bottom:16px}
+  .sub{color:#9ca3af;margin-bottom:24px;font-size:16px}
+  .card{background:#181b21;border:1px solid #262b36;border-radius:10px;padding:24px}
+  input,select,button{width:100%;padding:12px;margin-top:10px;border-radius:6px;border:1px solid #323846;background:#111317;color:#fff;font-size:14px}
+  button{background:#ea580c;border:none;font-weight:700;cursor:pointer;margin-top:14px}
+  .filters{display:flex;gap:8px;margin:24px 0 16px;flex-wrap:wrap}
+  .fbtn{width:auto;margin:0;padding:8px 14px;background:#181b21;border:1px solid #2b303c;font-weight:600}
+  .fbtn.active{background:#ea580c;border-color:#ea580c}
+  table{width:100%;border-collapse:collapse;background:#181b21;border-radius:8px;overflow:hidden}
+  td,th{padding:14px 16px;text-align:left;border-bottom:1px solid #242934}
+  .price{color:#fb923c;font-weight:700}
+  @media(max-width:768px){.hero{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <div class="demo-top-bar">
-    <div class="demo-bar-inner">
-      <a href="../../index.html#cases" class="demo-back-link">← Назад к портфолио Ивана</a>
-      <span>Демо-версия сайта для примера · <a href="../../index.html#contacts" class="demo-order-link">Заказать такой же</a></span>
+<div class="demo-nav-bar" style="background:#090c14;color:#f1f5f9;padding:10px 16px;font-family:sans-serif;font-size:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e263d;position:sticky;top:0;z-index:9999;">
+  <a href="../../index.html#showcase" onclick="if(window.opener){window.close();return false;}" style="color:#60a5fa;text-decoration:none;font-weight:600;">← Все примеры работ</a>
+  <span style="color:#94a3b8;font-size:12px;">Демо-макет</span>
+  <a href="https://vk.ru/izenkov2" target="_blank" style="background:#3b82f6;color:#fff;padding:5px 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:12px;">Заказать похожий</a>
+</div>
+<script>if(window.self!==window.top){document.querySelector('.demo-nav-bar').style.display='none';}</script>
+<div class="wrap">
+  <header><div class="logo"><span>СТО</span>ГАРАЖ 03</div><div>Ежедневно 09:00–20:00</div></header>
+  <section class="hero">
+    <div>
+      <h1>Честный ремонт авто с точной сметой до начала работ</h1>
+      <p class="sub">Показываем неисправность на подъёмнике, согласуем запчасти по цене и даём гарантию 1 год.</p>
     </div>
-  </div>
-
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#" class="brand"><span class="brand-box">СТО</span> ГАРАЖ <strong>03</strong></a>
-      <nav class="nav">
-        <a href="#price">Прайс-лист</a>
-        <a href="#trust">Как работаем</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
-      <a href="#estimate" class="btn btn-primary btn-sm">Оценить ремонт</a>
+    <div class="card">
+      <strong>Оценить стоимость ремонта</strong>
+      <input type="text" placeholder="Марка и модель (например, Toyota Camry)" />
+      <input type="text" placeholder="Что беспокоит или какая работа нужна" />
+      <button onclick="alert('Заявка отправлена мастеру-приёмщику!')">Узнать цену и время</button>
     </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="live-pill"><span class="pulse"></span> Сегодня свободны 2 подъёмника</div>
-          <h1>Ремонт и ТО без навязанных услуг с точной сметой до начала работ</h1>
-          <p class="sub">Называем цену до того, как машина заезжает в бокс. Показываем неисправности на фото/видео в мессенджер и возвращаем старые запчасти.</p>
-          <div class="hero-btns">
-            <a href="#price" class="btn btn-primary">Смотреть прайс</a>
-            <a href="#trust" class="btn btn-outline">Гарантии сервиса</a>
-          </div>
-        </div>
-        <aside id="estimate" class="card">
-          <h2>Быстрая оценка по марке авто</h2>
-          <form id="estForm" class="form">
-            <input type="text" name="car" placeholder="Марка, модель и год (напр. Toyota Camry 2016)" required />
-            <input type="text" name="issue" placeholder="Что беспокоит или какое ТО нужно" required />
-            <input type="text" name="contact" placeholder="Телефон, ВК или Telegram" required />
-            <button type="submit" class="btn btn-primary btn-block">Узнать стоимость</button>
-            <p id="estStatus" class="status"></p>
-          </form>
-        </aside>
-      </div>
-    </section>
-
-    <section id="price" class="section section-alt">
-      <div class="container">
-        <div class="head">
-          <h2>Прайс на основные работы</h2>
-          <div class="filters" id="filterBar">
-            <button type="button" class="f-btn active" data-cat="all">Все работы</button>
-            <button type="button" class="f-btn" data-cat="to">ТО и масла</button>
-            <button type="button" class="f-btn" data-cat="susp">Ходовая и тормоза</button>
-            <button type="button" class="f-btn" data-cat="diag">Диагностика</button>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="price-table">
-            <thead>
-              <tr><th>Услуга</th><th>Время</th><th>Цена</th></tr>
-            </thead>
-            <tbody id="priceBody">
-              <tr data-cat="to"><td>Замена масла в ДВС и масляного фильтра</td><td>30 мин</td><td><strong>от 800 ₽</strong></td></tr>
-              <tr data-cat="to"><td>Полная аппаратная замена масла в АКПП</td><td>1.5 часа</td><td><strong>от 2 500 ₽</strong></td></tr>
-              <tr data-cat="susp"><td>Замена передних тормозных колодок</td><td>40 мин</td><td><strong>от 1 000 ₽</strong></td></tr>
-              <tr data-cat="susp"><td>Комплексная диагностика ходовой на подъёмнике</td><td>30 мин</td><td><strong>700 ₽ (0 ₽ при ремонте)</strong></td></tr>
-              <tr data-cat="susp"><td>Замена стойки стабилизатора / шаровой опоры</td><td>45 мин</td><td><strong>от 900 ₽</strong></td></tr>
-              <tr data-cat="diag"><td>Компьютерная диагностика всех блоков + сброс ошибок</td><td>30 мин</td><td><strong>1 000 ₽</strong></td></tr>
-              <tr data-cat="diag"><td>Эндоскопия цилиндров + замер компрессии</td><td>1 час</td><td><strong>от 2 200 ₽</strong></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section id="trust" class="section">
-      <div class="container grid-3">
-        <div class="card"><h3>Фиксированная смета</h3><p>Цена не вырастет после разборки без вашего согласия по телефону или в чате.</p></div>
-        <div class="card"><h3>Допуск в ремзону</h3><p>Можете находиться рядом с автомобилем или получить подробный видеоотчёт в мессенджер.</p></div>
-        <div class="card"><h3>Гарантия 1 год</h3><p>Официальный заказ-наряд с печатью и гарантией до 20 000 км пробега на работы.</p></div>
-      </div>
-    </section>
-
-    <section id="contacts" class="section section-alt">
-      <div class="container cta-row">
-        <div>
-          <h2>ул. Автомобилистов, 14 · Ежедневно 09:00–20:00</h2>
-          <p>Запишитесь на удобное время без очередей в боксе.</p>
-        </div>
-        <div class="btn-row">
-          <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener noreferrer" class="btn btn-vk">Написать во ВКонтакте</a>
-          <a href="https://t.me/zawaaka" target="_blank" rel="noopener noreferrer" class="btn btn-tg">Написать в Telegram</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <script src="script.js"></script>
-</body>
-</html>
+  </section>
+  <section style="padding-bottom:60px">
+    <h2>Прайс-лист на основные работы</h2>
+    <div class="filters">
+      <button class="fbtn active" onclick="filterP('all',this)">Все работы</button>
+      <button class="fbtn" onclick="filterP('to',this)">ТО и масла</button>
+      <button class="fbtn" onclick="filterP('susp',this)">Ходовая и тормоза</button>
+    </div>
+    <table>
+      <tr data-cat="to"><td>Замена масла ДВС + фильтр</td><td>30 мин</td><td class="price">от 900 ₽</td></tr>
+      <tr data-cat="susp"><td>Диагностика ходовой на подъёмнике</td><td>40 мин</td><td class="price">800 ₽</td></tr>
+      <tr data-cat="susp"><td>Замена тормозных колодок (ось)</td><td>45 мин</td><td class="price">от 1 200 ₽</td></tr>
+      <tr data-cat="to"><td>Компьютерная диагностика систем</td><td>30 мин</td><td class="price">1 000 ₽</td></tr>
+    </table>
+  </section>
+</div>
+<script>
+function filterP(cat,btn){
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  document.querySelectorAll('table tr').forEach(r=>{r.style.display=(cat==='all'||r.dataset.cat===cat)?'':'none';});
+}
+</script>
+</body></html>
