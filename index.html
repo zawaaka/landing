@@ -12,7 +12,8 @@
       --bg: #090c14;
       --surface: #111625;
       --border: #1e263d;
-      --text: #f1f5f9;
+      --text: #f8fafc;
+      --text-soft: #cbd5e1;
       --muted: #94a3b8;
       --accent: #3b82f6;
       --accent-hover: #2563eb;
@@ -39,7 +40,7 @@
     }
     .brand { font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; }
     .nav { display: flex; gap: 24px; }
-    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+    .nav a { color: var(--text-soft); text-decoration: none; font-size: 14px; transition: color 0.2s; }
     .nav a:hover { color: var(--text); }
     .hero { padding: 80px 0 60px; max-width: 820px; }
     .badge, .tag {
@@ -51,7 +52,7 @@
     h1 { font-size: clamp(26px, 4.2vw, 42px); margin-bottom: 18px; }
     h2 { font-size: clamp(21px, 2.8vw, 28px); margin-bottom: 22px; }
     h3 { font-size: 15px; margin-bottom: 8px; }
-    .lead { color: var(--muted); font-size: 17px; max-width: 640px; margin-bottom: 28px; }
+    .lead { color: var(--text-soft); font-size: 17px; max-width: 640px; margin-bottom: 28px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
@@ -69,7 +70,7 @@
     .controls { display: flex; flex-wrap: wrap; gap: 10px; }
     .tabs, .view-switch { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 4px; }
     .tab, .vbtn {
-      background: transparent; border: none; color: var(--muted); padding: 8px 14px;
+      background: transparent; border: none; color: var(--text-soft); padding: 8px 14px;
       border-radius: 7px; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s;
     }
     .tab.active, .vbtn.active { background: var(--accent); color: #fff; }
@@ -84,7 +85,7 @@
     }
     .dots { display: flex; gap: 6px; }
     .dots i { width: 10px; height: 10px; border-radius: 50%; background: #28334d; display: block; }
-    .url-pill { color: var(--muted); background: var(--bg); padding: 4px 12px; border-radius: 6px; border: 1px solid var(--border); font-family: monospace; }
+    .url-pill { color: var(--text-soft); background: var(--bg); padding: 4px 12px; border-radius: 6px; border: 1px solid var(--border); font-family: monospace; }
     .ext { color: #60a5fa; text-decoration: none; font-weight: 600; }
     #demoFrame { width: 100%; height: 540px; border: none; display: block; background: #fff; }
     .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
@@ -93,12 +94,17 @@
       transition: border-color 0.2s;
     }
     .card:hover { border-color: rgba(59, 130, 246, 0.5); }
-    .card p { color: var(--muted); font-size: 14px; }
+    .card p { color: var(--text-soft); font-size: 14px; }
     .about-box {
       background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px;
       display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: center;
     }
-    .about-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--text); }
+    .about-lead { color: #f8fafc; font-weight: 500; margin-bottom: 14px; font-size: 16px; }
+    .about-desc { color: var(--text-soft); font-size: 14px; }
+    .about-list {
+      list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--text);
+      border-left: 1px solid var(--border); padding-left: 24px;
+    }
     .about-list li { padding-left: 20px; position: relative; }
     .about-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
     .calc-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; }
@@ -116,11 +122,12 @@
     .muted { color: var(--muted); font-size: 14px; }
     .total { font-family: 'Unbounded', sans-serif; font-size: 30px; font-weight: 700; margin: 8px 0 4px; color: #fff; }
     .days { color: #60a5fa; font-weight: 600; font-size: 15px; }
-    .foot { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 14px; }
-    .foot a { color: var(--muted); text-decoration: none; }
+    .foot { border-top: 1px solid var(--border); padding: 28px 0; color: var(--text-soft); font-size: 14px; }
+    .foot a { color: var(--text-soft); text-decoration: none; }
     .foot a:hover { color: var(--text); }
     @media (max-width: 768px) {
       .calc-grid, .about-box { grid-template-columns: 1fr; }
+      .about-list { border-left: none; padding-left: 0; border-top: 1px solid var(--border); padding-top: 20px; }
       .nav { display: none; }
       #demoFrame { height: 460px; }
     }
@@ -208,8 +215,8 @@
       <h2>Работаю напрямую, без менеджеров и воды</h2>
       <div class="about-box">
         <div>
-          <p class="lead" style="margin-bottom: 14px; font-size: 16px;">Привет, я Иван. Делаю быстрые сайты и удобные веб-инструменты для локального бизнеса, мастерских, студий и сферы услуг.</p>
-          <p class="muted">Не продаю «воздух» и не навязываю дорогие конструкторы с ежемесячной платой — собираю лёгкий сайт, который быстро открывается с мобильного интернета и сразу приводит клиента к заявке.</p>
+          <p class="about-lead">Привет, я Иван. Делаю быстрые сайты и удобные веб-инструменты для локального бизнеса, мастерских, студий и сферы услуг.</p>
+          <p class="about-desc">Не продаю «воздух» и не навязываю дорогие конструкторы с ежемесячной платой — собираю лёгкий сайт, который быстро открывается с мобильного интернета и сразу приводит клиента к заявке.</p>
         </div>
         <ul class="about-list">
           <li>Бесплатный набросок первого экрана в день обращения</li>
