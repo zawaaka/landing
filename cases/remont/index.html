@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бригада «РемСтрой 03» — Ремонт квартир под ключ</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23eab308'/%3E%3Cpath d='M7 16L16 8l9 8v9H7v-9z' fill='none' stroke='%23111827' stroke-width='2.6'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="demo-top-bar">
+    <div class="demo-bar-inner">
+      <a href="../../index.html#cases" class="demo-back-link">← Назад к портфолио Ивана</a>
+      <span>Демо-версия сайта для примера · <a href="../../index.html#contacts" class="demo-order-link">Заказать такой же</a></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo"><span class="logo-box">РС</span> РемСтрой <strong>03</strong></a>
+      <nav class="nav">
+        <a href="#calculator">Калькулятор</a>
+        <a href="#objects">Примеры смет</a>
+        <a href="#guarantees">Гарантии</a>
+      </nav>
+      <a href="#calculator" class="btn btn-primary btn-sm">Рассчитать смету</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">ЧАСТНАЯ БРИГАДА · БЕЗ ПОСРЕДНИКОВ</span>
+          <h1>Ремонт квартир под ключ с фиксированной ценой в договоре</h1>
+          <p class="subtitle">Черновые и чистовые работы, электрика, сантехника и закупка материалов по оптовым скидкам. Оплата строго поэтапно после приёмки.</p>
+          <div class="metrics">
+            <div><strong>0 ₽</strong><span>выезд на замер</span></div>
+            <div><strong>Поэтапно</strong><span>оплата после приёмки</span></div>
+            <div><strong>2 года</strong><span>гарантия по договору</span></div>
+          </div>
+        </div>
+
+        <div id="calculator" class="calc-card">
+          <h2>Калькулятор стоимости работ</h2>
+          <div class="calc-group">
+            <div class="label-row"><span>Площадь:</span><strong id="areaVal">48 м²</strong></div>
+            <input type="range" id="areaRange" min="20" max="140" value="48" step="1" />
+          </div>
+          <div class="calc-group">
+            <span class="field-label">Тип ремонта:</span>
+            <div class="seg-buttons" id="typeGroup">
+              <button type="button" class="seg-btn" data-rate="4500">Косметический</button>
+              <button type="button" class="seg-btn active" data-rate="8500">Капитальный</button>
+              <button type="button" class="seg-btn" data-rate="12500">Под ключ</button>
+            </div>
+          </div>
+          <div class="calc-group">
+            <span class="field-label">Тип жилья:</span>
+            <div class="seg-buttons" id="houseGroup">
+              <button type="button" class="seg-btn active" data-mult="1">Новостройка</button>
+              <button type="button" class="seg-btn" data-mult="1.15">Вторичка</button>
+            </div>
+          </div>
+          <div class="calc-result">
+            <div><span class="res-label">Ориентировочно за работы:</span><div class="res-price" id="totalPrice">408 000 ₽</div></div>
+            <div class="res-time"><span>Срок:</span><strong id="totalDays">~38 дней</strong></div>
+          </div>
+          <form id="calcForm" class="lead-row">
+            <input type="text" name="contact" placeholder="Телефон, ВК или Telegram" required />
+            <button type="submit" class="btn btn-primary">Получить смету</button>
+          </form>
+          <p id="calcStatus" class="status-msg"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="objects" class="section section-alt">
+      <div class="container">
+        <h2 class="sec-title">Примеры смет по сданным квартирам</h2>
+        <div class="objects-grid">
+          <article class="obj-card">
+            <span class="obj-badge">Новостройка · 42 м² · 32 дня</span>
+            <h3>Евродвушка в бетоне: электрика, сантехника, чистовая отделка</h3>
+            <div class="obj-numbers">
+              <div><span>Работы</span><strong>355 000 ₽</strong></div>
+              <div><span>Черновые</span><strong>142 000 ₽</strong></div>
+            </div>
+          </article>
+          <article class="obj-card">
+            <span class="obj-badge">Вторичка · 64 м² · 51 день</span>
+            <h3>Трёхкомнатная квартира с полным демонтажем старой отделки</h3>
+            <div class="obj-numbers">
+              <div><span>Работы</span><strong>610 000 ₽</strong></div>
+              <div><span>Черновые</span><strong>230 000 ₽</strong></div>
+            </div>
+          </article>
+          <article class="obj-card">
+            <span class="obj-badge">Санузел · 5.5 м² · 14 дней</span>
+            <h3>Совмещённый санузел с инсталляцией и душевым трапом</h3>
+            <div class="obj-numbers">
+              <div><span>Работы</span><strong>115 000 ₽</strong></div>
+              <div><span>Черновые</span><strong>48 000 ₽</strong></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guarantees" class="section">
+      <div class="container cta-box">
+        <div>
+          <h2>Приедем на замер и составим подробную смету бесплатно</h2>
+          <p>Напишите в удобный мессенджер — подскажем, на чём можно сэкономить без потери качества.</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener noreferrer" class="btn btn-vk">Написать во ВКонтакте</a>
+          <a href="https://t.me/zawaaka" target="_blank" rel="noopener noreferrer" class="btn btn-tg">Написать в Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мужская парикмахерская «ЦЕХ 03»</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310b981'/%3E%3Cpath d='M10 10l12 12M22 10L10 22' stroke='%230b0f0d' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="demo-top-bar">
+    <div class="demo-bar-inner">
+      <a href="../../index.html#cases" class="demo-back-link">← Назад к портфолио Ивана</a>
+      <span>Демо-версия сайта для примера · <a href="../../index.html#contacts" class="demo-order-link">Заказать такой же</a></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand"><span class="brand-tag">ЦЕХ</span> ПАРИКМАХЕРСКАЯ <strong>03</strong></a>
+      <nav class="nav">
+        <a href="#services">Прайс-лист</a>
+        <a href="#booking">Запись</a>
+      </nav>
+      <a href="#booking" class="btn btn-primary btn-sm">Записаться</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="promo-badge">Первый визит — скидка 20% на любую услугу</div>
+          <h1>Мужские стрижки и оформление бороды без лишнего пафоса</h1>
+          <p class="hero-desc">Подберём форму под рост волос и тип лица, аккуратно выведем контуры опасной бритвой и расскажем, как укладывать за 2 минуты утром.</p>
+          <div class="hero-stats">
+            <div><strong>4.9 ★</strong><span>Яндекс Карты и 2ГИС</span></div>
+            <div><strong>45 мин</strong><span>стрижка + мытьё головы</span></div>
+            <div><strong>0 ₽</strong><span>коррекция контуров</span></div>
+          </div>
+        </div>
+
+        <aside id="booking" class="booking-card">
+          <h2>Забронировать кресло</h2>
+          <form id="bookForm" class="book-form">
+            <select name="service" id="serviceSelect">
+              <option value="Мужская стрижка — 1 200 ₽">Мужская стрижка — 1 200 ₽</option>
+              <option value="Стрижка + Борода — 1 900 ₽">Стрижка + Борода — 1 900 ₽</option>
+              <option value="Моделирование бороды — 900 ₽">Моделирование бороды — 900 ₽</option>
+              <option value="Стрижка машинкой — 700 ₽">Стрижка машинкой — 700 ₽</option>
+            </select>
+            <div class="slots" id="slotGroup">
+              <button type="button" class="slot active" data-time="Сегодня, 16:30">16:30</button>
+              <button type="button" class="slot" data-time="Сегодня, 18:00">18:00</button>
+              <button type="button" class="slot" data-time="Сегодня, 19:30">19:30</button>
+              <button type="button" class="slot" data-time="Завтра, 11:00">Завтра 11:00</button>
+            </div>
+            <input type="text" name="name" placeholder="Ваше имя" required />
+            <input type="text" name="contact" placeholder="Телефон или Telegram / ВК" required />
+            <button type="submit" class="btn btn-primary btn-block">Подтвердить запись</button>
+            <p id="bookStatus" class="status-text"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2 class="sec-title">Услуги и стоимость</h2>
+        <div class="services-grid">
+          <div class="srv-card"><div class="srv-top"><h3>Мужская стрижка</h3><span>1 200 ₽</span></div><p>Классика, фейд, кроп или удлинённая стрижка ножницами.</p></div>
+          <div class="srv-card srv-featured"><div class="srv-top"><h3>Стрижка + Борода</h3><span>1 900 ₽</span></div><p>Полный комплекс с распариванием горячим полотенцем.</p></div>
+          <div class="srv-card"><div class="srv-top"><h3>Моделирование бороды</h3><span>900 ₽</span></div><p>Геометрия машинкой и ножницами, окантовка лезвием.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container bottom-bar">
+        <div>
+          <h2>ул. Ленина, 42 · Ежедневно 10:00–21:00</h2>
+          <p>Бесплатная парковка перед входом. Записывайтесь в удобный мессенджер.</p>
+        </div>
+        <div class="bottom-btns">
+          <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener noreferrer" class="btn btn-vk">Записаться во ВКонтакте</a>
+          <a href="https://t.me/zawaaka" target="_blank" rel="noopener noreferrer" class="btn btn-tg">Записаться в Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
