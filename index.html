@@ -3,205 +3,99 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Иван · Сайты для бизнеса</title>
-  <meta name="description" content="Разработка быстрых продающих сайтов и лендингов для малого бизнеса за 1–3 дня. Адаптив под смартфоны, заявки в 1 клик." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b82f6'/%3E%3Cpath d='M9 17l5 5 9-11' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <title>Иван · Сайты для малого бизнеса</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#" class="logo">
-        <span class="logo-mark">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-        </span>
-        <span>Иван · Сайты для бизнеса</span>
-      </a>
+  <header class="top">
+    <div class="wrap row">
+      <a href="#" class="brand">Иван · Веб-разработка</a>
       <nav class="nav">
-        <a href="#cases">Примеры работ</a>
-        <a href="#process">Этапы</a>
-        <a href="#pricing">Цены</a>
-        <a href="#contacts">Контакты</a>
+        <a href="#showcase">Кейсы</a>
+        <a href="#calc">Расчёт</a>
+        <a href="#contact">Контакты</a>
       </nav>
-      <div class="header-actions">
-        <button type="button" id="themeToggle" class="theme-btn" title="Переключить тему" aria-label="Переключить тему">☀️ Светлая</button>
-        <a href="#contacts" class="btn btn-primary btn-sm">Обсудить проект</a>
-      </div>
     </div>
   </header>
 
-  <main>
+  <main class="wrap">
     <section class="hero">
-      <div class="container hero-grid">
+      <span class="badge">Запуск за 2–3 дня · Без агентских наценок</span>
+      <h1>Делаю сайты для малого бизнеса, которые приносят заявки</h1>
+      <p class="lead">Понятная структура, быстрая загрузка на телефонах и переход в ВК или Telegram в один клик.</p>
+      <div class="actions">
+        <a href="#contact" class="btn primary">Обсудить задачу</a>
+        <a href="#showcase" class="btn ghost">Покрутить примеры</a>
+      </div>
+    </section>
+
+    <section id="showcase" class="block">
+      <div class="head-row">
         <div>
-          <span class="badge">Сайты для малого бизнеса · Без переплат агентствам</span>
-          <h1>Сделаю быстрый сайт для вашего бизнеса за&nbsp;2–3&nbsp;дня</h1>
-          <p class="hero-sub">
-            Понятная структура, адаптация под смартфоны и прямые кнопки связи во ВКонтакте и Telegram — чтобы клиенты оставляли заявки, а не закрывали вкладку.
-          </p>
-          <div class="hero-cta">
-            <a href="#contacts" class="btn btn-primary">Обсудить задачу</a>
-            <a href="#cases" class="btn btn-secondary">Посмотреть демо-сайты</a>
+          <span class="tag">Живое превью</span>
+          <h2>Покликайте демо-сайты прямо здесь</h2>
+        </div>
+        <div class="controls">
+          <div class="tabs" id="caseTabs">
+            <button class="tab active" data-url="cases/autoservice/">СТО «Гараж 03»</button>
+            <button class="tab" data-url="cases/remont/">«РемСтрой 03»</button>
+            <button class="tab" data-url="cases/barbershop/">«ЦЕХ 03»</button>
           </div>
-          <div class="hero-points">
-            <div><strong>В день обращения</strong> первый рабочий прототип</div>
-            <div><strong>100% адаптив</strong> удобно открывать с телефона</div>
-            <div><strong>Без абонентки</strong> сайт полностью ваш</div>
+          <div class="view-switch">
+            <button class="vbtn active" data-mode="desktop">ПК</button>
+            <button class="vbtn" data-mode="mobile">Телефон</button>
           </div>
         </div>
+      </div>
 
-        <div class="code-card" aria-hidden="true">
-          <div class="code-top">
-            <span class="dot r"></span>
-            <span class="dot y"></span>
-            <span class="dot g"></span>
-            <span class="code-title">landing-config.js</span>
-          </div>
-          <pre class="code-body"><code>const project = {
-  author: "Иван",
-  focus: "Малый и локальный бизнес",
-  deadline: "2–3 дня под ключ",
-  mobileFirst: true,
-  leadChannels: ["ВКонтакте", "Telegram"],
-  priceStart: "от 3 000 ₽"
-};
+      <div class="browser" id="previewBox">
+        <div class="browser-bar">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="url-pill" id="previewUrl">cases/autoservice/</span>
+          <a href="cases/autoservice/" target="_blank" id="openFull" class="ext">Открыть в новой вкладке ↗</a>
+        </div>
+        <iframe id="demoFrame" src="cases/autoservice/" title="Демо-сайт"></iframe>
+      </div>
+    </section>
 
-function launchSite(business) {
-  return `${business.name} → готово к заявкам`;
-}</code></pre>
+    <section id="calc" class="block">
+      <span class="tag">Прозрачный расчёт</span>
+      <h2>Соберите формат под вашу задачу</h2>
+      <div class="calc-grid">
+        <div class="calc-opts">
+          <label class="opt"><input type="radio" name="base" value="3000" data-days="1–2 дня" checked /> Визитка / мультиссылка (от 3 000 ₽)</label>
+          <label class="opt"><input type="radio" name="base" value="6000" data-days="2–3 дня" /> Лендинг под ключ на 5–7 блоков (от 6 000 ₽)</label>
+          <label class="opt"><input type="checkbox" id="optCalc" value="1500" /> Калькулятор сметы или прайс с фильтрами (+1 500 ₽)</label>
+          <label class="opt"><input type="checkbox" id="optSeo" value="1000" /> Настройка мета-тегов, фавиконки и запуск на домене (+1 000 ₽)</label>
+        </div>
+        <div class="calc-res">
+          <div class="muted">Ориентировочно</div>
+          <div class="total" id="totalPrice">от 3 000 ₽</div>
+          <div class="days" id="totalDays">Срок: 1–2 дня</div>
+          <a href="#contact" class="btn primary full">Зафиксировать расчёт</a>
         </div>
       </div>
     </section>
 
-    <section id="cases" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">ПОРТФОЛИО</span>
-          <h2>Живые демо-проекты под популярные ниши</h2>
-          <p>Каждый пример можно открыть и покликать прямо сейчас — внутри рабочие калькуляторы, фильтры прайса и формы записи.</p>
-        </div>
-
-        <div class="cases-grid">
-          <article class="case-card">
-            <div>
-              <span class="case-tag">Автобизнес · СТО</span>
-              <h3>Автосервис «Гараж 03»</h3>
-              <p>Тёмный индустриальный стиль, быстрая оценка ремонта по марке авто, интерактивный прайс-лист с фильтрами по видам работ и блок доверия.</p>
-            </div>
-            <a href="cases/autoservice/" class="btn btn-secondary btn-block">Открыть демо-сайт →</a>
-          </article>
-
-          <article class="case-card">
-            <div>
-              <span class="case-tag">Строительство и отделка</span>
-              <h3>Бригада «РемСтрой 03»</h3>
-              <p>Светлый контрастный дизайн, интерактивный калькулятор сметы по площади и типу жилья, реальные примеры смет по сданным квартирам.</p>
-            </div>
-            <a href="cases/remont/" class="btn btn-secondary btn-block">Открыть демо-сайт →</a>
-          </article>
-
-          <article class="case-card">
-            <div>
-              <span class="case-tag">Локальный сервис · Бьюти</span>
-              <h3>Парикмахерская «ЦЕХ 03»</h3>
-              <p>Глубокая изумрудная палитра, онлайн-бронирование с выбором свободного окна времени на сегодня, прайс-лист и карточки мастеров.</p>
-            </div>
-            <a href="cases/barbershop/" class="btn btn-secondary btn-block">Открыть демо-сайт →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="process" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">КАК РАБОТАЕМ</span>
-          <h2>Без затянутых брифов и сложных терминов</h2>
-        </div>
-
-        <div class="steps-grid">
-          <div class="step-card">
-            <span class="step-num">01</span>
-            <h3>Короткое обсуждение</h3>
-            <p>Списываемся в ВК или Telegram, вы скидываете прайс, фото или пару слов о вашей услуге.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">02</span>
-            <h3>Прототип в тот же день</h3>
-            <p>Собираю рабочий черновик на тестовой ссылке — вы сразу видите структуру с телефона и компьютера.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">03</span>
-            <h3>Правки и запуск</h3>
-            <p>Корректируем тексты и детали, подключаем кнопки связи и переносим готовый сайт на ваш домен.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">ПРОЗРАЧНЫЕ ЦЕНЫ</span>
-          <h2>Понятная стоимость без скрытых доплат</h2>
-        </div>
-
-        <div class="pricing-grid">
-          <div class="price-card">
-            <div class="price-top">
-              <span class="price-name">Сайт-визитка / Мультиссылка</span>
-              <div class="price-val">от 3 000 ₽</div>
-              <span class="price-time">Срок: 1–2 дня</span>
-            </div>
-            <ul class="price-list">
-              <li>Один экран с ключевым предложением</li>
-              <li>Прайс или список основных услуг</li>
-              <li>Прямые кнопки перехода во ВКонтакте и Telegram</li>
-              <li>Полная адаптация под смартфоны</li>
-            </ul>
-            <a href="#contacts" class="btn btn-secondary btn-block">Заказать визитку</a>
-          </div>
-
-          <div class="price-card price-featured">
-            <div class="price-top">
-              <span class="price-name">Продающий лендинг под ключ</span>
-              <div class="price-val">от 6 000 ₽</div>
-              <span class="price-time">Срок: 2–3 дня</span>
-            </div>
-            <ul class="price-list">
-              <li>Продуманная структура из 5–7 блоков</li>
-              <li>Калькулятор расчёта или интерактивный прайс</li>
-              <li>Форма заявки + кнопки мессенджеров</li>
-              <li>Базовая SEO-настройка и помощь с запуском</li>
-            </ul>
-            <a href="#contacts" class="btn btn-primary btn-block">Заказать лендинг</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacts" class="section">
-      <div class="container contact-box">
-        <div>
-          <span class="eyebrow">СВЯЗЬ НАПРЯМУЮ</span>
-          <h2>Напишите, какая у вас ниша — покажу, как можно оформить сайт</h2>
-          <p>Отвечаю быстро, без навязчивых звонков и менеджеров. Можно сразу скинуть ссылку на вашу группу ВК или текущий сайт.</p>
-        </div>
-        <div class="contact-buttons">
-          <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener noreferrer" class="btn btn-vk">Написать во ВКонтакте</a>
-          <a href="https://t.me/zawaaka" target="_blank" rel="noopener noreferrer" class="btn btn-tg">Написать в Telegram</a>
-        </div>
+    <section id="contact" class="block cta">
+      <h2>Напишите вашу нишу — покажу, как оформить сайт</h2>
+      <p class="lead">Отвечаю лично в течение 15 минут. Можно сразу скинуть ссылку на группу ВК.</p>
+      <div class="actions">
+        <a href="https://vk.ru/izenkov2" target="_blank" class="btn primary">Написать во ВКонтакте</a>
+        <a href="https://t.me/zawaaka" target="_blank" class="btn ghost">Написать в Telegram</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
+  <footer class="foot">
+    <div class="wrap row">
       <span>Иван · Сайты для бизнеса</span>
       <a href="#">Наверх ↑</a>
     </div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
