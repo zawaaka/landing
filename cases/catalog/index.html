@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SLADKO 43 — Авторские десерты и торты-мороженое</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="demo-nav-bar">
+    <a href="../../index.html#showcase" class="demo-back" id="demoBackBtn">← Все примеры работ</a>
+    <span class="demo-label">Демо-макет витрины</span>
+    <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener" class="demo-order">Заказать похожий</a>
+  </div>
+
+  <header class="header">
+    <div class="wrap header-row">
+      <div class="brand"><span>SLADKO</span> 43</div>
+      <div class="header-info">Доставка по городу за 60 мин</div>
+      <button type="button" class="cart-btn" id="openCartBtn">
+        Корзина <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="pill">Натуральные сливки · Без консервантов</span>
+      <h1>Торты-мороженое и авторские десерты с доставкой к столу</h1>
+      <p>Выберите десерт, соберите корзину и отправьте готовый заказ в ВК в один клик — без долгих переписок.</p>
+    </section>
+
+    <section class="toolbar">
+      <input type="search" id="searchInput" class="search-input" placeholder="Поиск по названию или вкусу (например, манго, фисташка)..." />
+      <div class="cats" id="catTabs">
+        <button type="button" class="cat-btn active" data-cat="all">Все</button>
+        <button type="button" class="cat-btn" data-cat="ice">Торты-мороженое</button>
+        <button type="button" class="cat-btn" data-cat="cake">Праздничные торты</button>
+        <button type="button" class="cat-btn" data-cat="tea">Наборы к чаю</button>
+      </div>
+    </section>
+
+    <section class="catalog-sec">
+      <div class="catalog-grid" id="catalogGrid"></div>
+      <p class="empty-msg" id="emptyMsg" hidden>По вашему запросу десертов не найдено. Попробуйте изменить фильтр.</p>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="cartModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Ваш заказ</h2>
+        <button type="button" class="close-btn" id="closeCartBtn" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="cart-list" id="cartList"></div>
+      <div class="modal-foot">
+        <div class="total-row">
+          <span>Итого к оплате:</span>
+          <strong id="cartTotal">0 ₽</strong>
+        </div>
+        <button type="button" class="order-vk-btn" id="checkoutBtn">Оформить заказ в ВК</button>
+        <p class="order-status" id="orderStatus"></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

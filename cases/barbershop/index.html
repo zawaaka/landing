@@ -1,52 +1,48 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>ЦЕХ 03 — Мужская парикмахерская</title>
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0c110e;color:#ecfdf5;line-height:1.5}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-  header{padding:20px 0;border-bottom:1px solid #1b2821;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-weight:800;font-size:20px;letter-spacing:1px}.logo span{color:#10b981}
-  .hero{padding:56px 0;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
-  h1{font-size:36px;line-height:1.15;margin-bottom:16px}
-  .box{background:#131b17;border:1px solid #1f3027;border-radius:12px;padding:24px}
-  .slots{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-  .slot{padding:8px 12px;border:1px solid #263b30;border-radius:6px;background:#0c110e;color:#a7f3d0;cursor:pointer;font-size:13px}
-  .slot.active{background:#10b981;color:#052e16;font-weight:700}
-  select,input,button{width:100%;padding:11px;margin-top:10px;border-radius:6px;border:1px solid #263b30;background:#0c110e;color:#fff}
-  button{background:#10b981;color:#052e16;border:none;font-weight:700;cursor:pointer;margin-top:14px}
-  @media(max-width:768px){.hero{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЦЕХ 03 — Мужская парикмахерская</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-<div class="demo-nav-bar" style="background:#090c14;color:#f1f5f9;padding:10px 16px;font-family:sans-serif;font-size:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e263d;position:sticky;top:0;z-index:9999;">
-  <a href="../../index.html#showcase" onclick="if(window.opener){window.close();return false;}" style="color:#60a5fa;text-decoration:none;font-weight:600;">← Все примеры работ</a>
-  <span style="color:#94a3b8;font-size:12px;">Демо-макет</span>
-  <a href="https://vk.ru/izenkov2" target="_blank" style="background:#3b82f6;color:#fff;padding:5px 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:12px;">Заказать похожий</a>
-</div>
-<script>if(window.self!==window.top){document.querySelector('.demo-nav-bar').style.display='none';}</script>
-<div class="wrap">
-  <header><div class="logo">ЦЕХ <span>03</span></div><div>Скидка 20% на первый визит</div></header>
-  <section class="hero">
-    <div>
-      <h1>Мужские стрижки и оформление бороды без лишнего пафоса</h1>
-      <p style="color:#a7f3d0">Подберём форму под тип лица, угостим хорошим кофе и уложимся ровно в 45 минут.</p>
-    </div>
-    <div class="box">
-      <strong>Онлайн-запись на сегодня</strong>
-      <select><option>Мужская стрижка — 1 200 ₽</option><option>Стрижка + борода — 1 900 ₽</option><option>Оформление бороды — 900 ₽</option></select>
-      <div class="slots">
-        <span class="slot active" onclick="pickS(this)">14:30</span>
-        <span class="slot" onclick="pickS(this)">16:00</span>
-        <span class="slot" onclick="pickS(this)">17:30</span>
-        <span class="slot" onclick="pickS(this)">19:00</span>
+  <div class="demo-nav-bar">
+    <a href="../../index.html#showcase" class="demo-back" id="demoBackBtn">← Все примеры работ</a>
+    <span class="demo-label">Демо-макет</span>
+    <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener" class="demo-order">Заказать похожий</a>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo">ЦЕХ <span>03</span></div>
+      <div>Скидка 20% на первый визит</div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Мужские стрижки и оформление бороды без лишнего пафоса</h1>
+        <p class="hero-sub">Подберём форму под тип лица, угостим хорошим кофе и уложимся ровно в 45 минут.</p>
       </div>
-      <input type="text" placeholder="Ваше имя и телефон" />
-      <button onclick="alert('Вы записаны! Ждём в ЦЕХ 03.')">Записаться на выбранное время</button>
-    </div>
-  </section>
-</div>
-<script>function pickS(el){document.querySelectorAll('.slot').forEach(s=>s.classList.remove('active'));el.classList.add('active');}</script>
-</body></html>
+      <form class="box" id="bookForm">
+        <strong>Онлайн-запись на сегодня</strong>
+        <select id="serviceSelect">
+          <option>Мужская стрижка — 1 200 ₽</option>
+          <option>Стрижка + борода — 1 900 ₽</option>
+          <option>Оформление бороды — 900 ₽</option>
+        </select>
+        <div class="slots" id="slotGroup">
+          <button type="button" class="slot active" data-time="14:30">14:30</button>
+          <button type="button" class="slot" data-time="16:00">16:00</button>
+          <button type="button" class="slot" data-time="17:30">17:30</button>
+          <button type="button" class="slot" data-time="19:00">19:00</button>
+        </div>
+        <input type="text" required placeholder="Ваше имя и телефон" />
+        <button type="submit" class="submit-btn">Записаться на выбранное время</button>
+        <p class="status" id="bookStatus"></p>
+      </form>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,69 +1,55 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>СТО «Гараж 03» — Ремонт и диагностика авто</title>
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#111317;color:#f3f4f6;line-height:1.5}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-  header{padding:20px 0;border-bottom:1px solid #232730;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-weight:800;font-size:20px;letter-spacing:1px}.logo span{background:#ea580c;color:#fff;padding:2px 8px;border-radius:4px;margin-right:8px}
-  .hero{padding:60px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
-  h1{font-size:36px;line-height:1.15;margin-bottom:16px}
-  .sub{color:#9ca3af;margin-bottom:24px;font-size:16px}
-  .card{background:#181b21;border:1px solid #262b36;border-radius:10px;padding:24px}
-  input,select,button{width:100%;padding:12px;margin-top:10px;border-radius:6px;border:1px solid #323846;background:#111317;color:#fff;font-size:14px}
-  button{background:#ea580c;border:none;font-weight:700;cursor:pointer;margin-top:14px}
-  .filters{display:flex;gap:8px;margin:24px 0 16px;flex-wrap:wrap}
-  .fbtn{width:auto;margin:0;padding:8px 14px;background:#181b21;border:1px solid #2b303c;font-weight:600}
-  .fbtn.active{background:#ea580c;border-color:#ea580c}
-  table{width:100%;border-collapse:collapse;background:#181b21;border-radius:8px;overflow:hidden}
-  td,th{padding:14px 16px;text-align:left;border-bottom:1px solid #242934}
-  .price{color:#fb923c;font-weight:700}
-  @media(max-width:768px){.hero{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СТО «Гараж 03» — Ремонт и диагностика авто</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-<div class="demo-nav-bar" style="background:#090c14;color:#f1f5f9;padding:10px 16px;font-family:sans-serif;font-size:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e263d;position:sticky;top:0;z-index:9999;">
-  <a href="../../index.html#showcase" onclick="if(window.opener){window.close();return false;}" style="color:#60a5fa;text-decoration:none;font-weight:600;">← Все примеры работ</a>
-  <span style="color:#94a3b8;font-size:12px;">Демо-макет</span>
-  <a href="https://vk.ru/izenkov2" target="_blank" style="background:#3b82f6;color:#fff;padding:5px 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:12px;">Заказать похожий</a>
-</div>
-<script>if(window.self!==window.top){document.querySelector('.demo-nav-bar').style.display='none';}</script>
-<div class="wrap">
-  <header><div class="logo"><span>СТО</span>ГАРАЖ 03</div><div>Ежедневно 09:00–20:00</div></header>
-  <section class="hero">
-    <div>
-      <h1>Честный ремонт авто с точной сметой до начала работ</h1>
-      <p class="sub">Показываем неисправность на подъёмнике, согласуем запчасти по цене и даём гарантию 1 год.</p>
-    </div>
-    <div class="card">
-      <strong>Оценить стоимость ремонта</strong>
-      <input type="text" placeholder="Марка и модель (например, Toyota Camry)" />
-      <input type="text" placeholder="Что беспокоит или какая работа нужна" />
-      <button onclick="alert('Заявка отправлена мастеру-приёмщику!')">Узнать цену и время</button>
-    </div>
-  </section>
-  <section style="padding-bottom:60px">
-    <h2>Прайс-лист на основные работы</h2>
-    <div class="filters">
-      <button class="fbtn active" onclick="filterP('all',this)">Все работы</button>
-      <button class="fbtn" onclick="filterP('to',this)">ТО и масла</button>
-      <button class="fbtn" onclick="filterP('susp',this)">Ходовая и тормоза</button>
-    </div>
-    <table>
-      <tr data-cat="to"><td>Замена масла ДВС + фильтр</td><td>30 мин</td><td class="price">от 900 ₽</td></tr>
-      <tr data-cat="susp"><td>Диагностика ходовой на подъёмнике</td><td>40 мин</td><td class="price">800 ₽</td></tr>
-      <tr data-cat="susp"><td>Замена тормозных колодок (ось)</td><td>45 мин</td><td class="price">от 1 200 ₽</td></tr>
-      <tr data-cat="to"><td>Компьютерная диагностика систем</td><td>30 мин</td><td class="price">1 000 ₽</td></tr>
-    </table>
-  </section>
-</div>
-<script>
-function filterP(cat,btn){
-  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
-  document.querySelectorAll('table tr').forEach(r=>{r.style.display=(cat==='all'||r.dataset.cat===cat)?'':'none';});
-}
-</script>
-</body></html>
+  <div class="demo-nav-bar">
+    <a href="../../index.html#showcase" class="demo-back" id="demoBackBtn">← Все примеры работ</a>
+    <span class="demo-label">Демо-макет</span>
+    <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener" class="demo-order">Заказать похожий</a>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo"><span>СТО</span>ГАРАЖ 03</div>
+      <div>Ежедневно 09:00–20:00</div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Честный ремонт авто с точной сметой до начала работ</h1>
+        <p class="sub">Показываем неисправность на подъёмнике, согласуем запчасти по цене и даём гарантию 1 год.</p>
+      </div>
+      <form class="card" id="estForm">
+        <strong>Оценить стоимость ремонта</strong>
+        <input type="text" required placeholder="Марка и модель (например, Toyota Camry)" />
+        <input type="text" required placeholder="Что беспокоит или какая работа нужна" />
+        <button type="submit">Узнать цену и время</button>
+        <p class="status" id="estStatus"></p>
+      </form>
+    </section>
+
+    <section class="price-sec">
+      <h2>Прайс-лист на основные работы</h2>
+      <div class="filters" id="priceFilters">
+        <button type="button" class="fbtn active" data-cat="all">Все работы</button>
+        <button type="button" class="fbtn" data-cat="to">ТО и масла</button>
+        <button type="button" class="fbtn" data-cat="susp">Ходовая и тормоза</button>
+      </div>
+      <table>
+        <tbody id="priceBody">
+          <tr data-cat="to"><td>Замена масла ДВС + фильтр</td><td>30 мин</td><td class="price">от 900 ₽</td></tr>
+          <tr data-cat="susp"><td>Диагностика ходовой на подъёмнике</td><td>40 мин</td><td class="price">800 ₽</td></tr>
+          <tr data-cat="susp"><td>Замена тормозных колодок (ось)</td><td>45 мин</td><td class="price">от 1 200 ₽</td></tr>
+          <tr data-cat="to"><td>Компьютерная диагностика систем</td><td>30 мин</td><td class="price">1 000 ₽</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>

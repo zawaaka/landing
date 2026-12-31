@@ -1,57 +1,45 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>РемСтрой 03 — Ремонт квартир под ключ</title>
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8fafc;color:#0f172a;line-height:1.5}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-  header{padding:20px 0;border-bottom:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-weight:800;font-size:20px}.logo span{background:#eab308;padding:2px 8px;border-radius:4px;margin-right:6px}
-  .hero{padding:56px 0;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
-  h1{font-size:36px;line-height:1.15;margin-bottom:16px}
-  .calc{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px;box-shadow:0 10px 25px rgba(0,0,0,0.05)}
-  label{display:block;font-size:14px;font-weight:600;margin-top:12px}
-  input,select,button{width:100%;padding:11px;margin-top:6px;border-radius:6px;border:1px solid #cbd5e1;font-size:14px}
-  button{background:#0f172a;color:#fff;border:none;font-weight:700;cursor:pointer;margin-top:16px}
-  .res{margin-top:16px;padding:14px;background:#fefce8;border:1px solid #fde047;border-radius:8px;font-weight:700;font-size:18px}
-  @media(max-width:768px){.hero{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>РемСтрой 03 — Ремонт квартир под ключ</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-<div class="demo-nav-bar" style="background:#090c14;color:#f1f5f9;padding:10px 16px;font-family:sans-serif;font-size:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e263d;position:sticky;top:0;z-index:9999;">
-  <a href="../../index.html#showcase" onclick="if(window.opener){window.close();return false;}" style="color:#60a5fa;text-decoration:none;font-weight:600;">← Все примеры работ</a>
-  <span style="color:#94a3b8;font-size:12px;">Демо-макет</span>
-  <a href="https://vk.ru/izenkov2" target="_blank" style="background:#3b82f6;color:#fff;padding:5px 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:12px;">Заказать похожий</a>
-</div>
-<script>if(window.self!==window.top){document.querySelector('.demo-nav-bar').style.display='none';}</script>
-<div class="wrap">
-  <header><div class="logo"><span>РС</span>РемСтрой 03</div><div>Бесплатный замер и смета</div></header>
-  <section class="hero">
-    <div>
-      <h1>Ремонт квартир с фиксированной сметой и оплатой по этапам</h1>
-      <p style="color:#475569">Работаем по договору, присылаем фотоотчёт каждые 2 дня, закупаем черновые материалы со скидкой.</p>
-    </div>
-    <div class="calc">
-      <strong>Рассчитать стоимость работ</strong>
-      <label>Площадь квартиры: <span id="sqV">45</span> м²</label>
-      <input type="range" min="20" max="130" value="45" oninput="document.getElementById('sqV').textContent=this.value;calcR()" id="sq" />
-      <label>Тип ремонта</label>
-      <select id="tp" onchange="calcR()">
-        <option value="4500">Косметический (от 4 500 ₽/м²)</option>
-        <option value="8500" selected>Капитальный (от 8 500 ₽/м²)</option>
-        <option value="12000">Под ключ с дизайном (от 12 000 ₽/м²)</option>
-      </select>
-      <div class="res" id="out">Итого: ~ 382 500 ₽</div>
-      <button onclick="alert('Заявка на бесплатный замер принята!')">Вызвать замерщика</button>
-    </div>
-  </section>
-</div>
-<script>
-function calcR(){
-  const s=+document.getElementById('sq').value, t=+document.getElementById('tp').value;
-  document.getElementById('out').textContent='Итого: ~ '+(s*t).toLocaleString('ru-RU')+' ₽';
-}
-</script>
-</body></html>
+  <div class="demo-nav-bar">
+    <a href="../../index.html#showcase" class="demo-back" id="demoBackBtn">← Все примеры работ</a>
+    <span class="demo-label">Демо-макет</span>
+    <a href="https://vk.ru/izenkov2" target="_blank" rel="noopener" class="demo-order">Заказать похожий</a>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo"><span>РС</span>РемСтрой 03</div>
+      <div>Бесплатный замер и смета</div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Ремонт квартир с фиксированной сметой и оплатой по этапам</h1>
+        <p class="hero-sub">Работаем по договору, присылаем фотоотчёт каждые 2 дня, закупаем черновые материалы со скидкой.</p>
+      </div>
+      <form class="calc" id="calcForm">
+        <strong>Рассчитать стоимость работ</strong>
+        <label for="areaRange">Площадь квартиры: <span id="areaVal">45 м²</span></label>
+        <input type="range" id="areaRange" min="20" max="130" value="45" />
+        <label for="typeSelect">Тип ремонта</label>
+        <select id="typeSelect">
+          <option value="4500">Косметический (от 4 500 ₽/м²)</option>
+          <option value="8500" selected>Капитальный (от 8 500 ₽/м²)</option>
+          <option value="12000">Под ключ с дизайном (от 12 000 ₽/м²)</option>
+        </select>
+        <div class="res" id="totalPrice">Итого: ~ 382 500 ₽</div>
+        <button type="submit">Вызвать замерщика</button>
+        <p class="status" id="calcStatus"></p>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
